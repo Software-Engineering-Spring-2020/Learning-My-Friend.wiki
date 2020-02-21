@@ -9,6 +9,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * Importing videos  
 * Using Latex notation  
 * Image citations  
+* Sub-lists  
 
 ## Screens and UI
 
@@ -38,6 +39,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ✎ Access draw menu
 * ⤷ Access animate menu
 * 🙋 Enter present mode
+> Technical note: When the user enters present mode, they navigate through slides using the left and right arrow keys
 
 ### File menu
 * 💾 Save file
@@ -45,6 +47,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * 🖼 Import images
 * 🎵 Import sound
 * 🖃 Export file
+> Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s.  
 
 ### Draw menu
 * ▭ Draw rectangle
@@ -57,11 +60,15 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ℳ Change font
 * ⬤ Bulleted list
 * \# Numbered list 
+> Note: I forgot the "Insert Text Box" button. This would be on the left of this menu.
+> You can make a bulleted or numbered list after you highlight the text.
 
 ### Animate menu
-* ⤳ Animate across screen
+* ⤳ Animate moving shape
 * ○ ⬤ Fade in
 * ⬤ ○ Fade out 
+> Technical note: animations start in Present mode as soon as the slide is first opened. When slides are exported, they export what the slide looked like after all animations have been done. 
+> Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported? 
 
 ### Object selection menu 
 * ⋆ Select
@@ -71,3 +78,6 @@ Learning My Friend is an application that helps make potentially intimidating ma
 ## Scenarios
 
 ## Glossary
+### Object
+Technical: An object is any user-created shape or collection of shapes, including text and DrawSpaces.
+Prose: Objects are everything users work with in Learning My Friend. They can be text, shapes, or even entire slides.
