@@ -9,7 +9,8 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * Importing videos  
 * Using Latex notation  
 * Image citations  
-* Sub-lists  
+* Sub-lists/*
+/* May end up being a goal if it turns out to be simple to implement  
 
 ## Screens and UI
 
@@ -61,7 +62,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ⬤ Bulleted list
 * \# Numbered list 
 > Note: I forgot the "Insert Text Box" button. This would be on the left of this menu.
-> You can make a bulleted or numbered list after you highlight the text.
+> Usability note: You can make a bulleted or numbered list after you highlight the text.
 
 ### Animate menu
 * ⤳ Animate moving shape
@@ -74,6 +75,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ⋆ Select
 * 🗚 Change size
 * ∠ Rotate
+> Technical note: Is there a way to make the object selection menu disappear when it's not being used? Only the "text" and "draw" menus require it.
 
 ## Scenarios
 
