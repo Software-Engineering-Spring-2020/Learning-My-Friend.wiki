@@ -14,7 +14,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 
 ### Screen with file menu 
 
-[Imgur](https://i.imgur.com/O403GwI.png)
+<img src="https://i.imgur.com/DyclTNV.gif" alt="Gif of Monstrous game">
 
 ### Screen with edit text menu
 
