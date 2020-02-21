@@ -14,23 +14,23 @@ Learning My Friend is an application that helps make potentially intimidating ma
 
 ### Screen with file menu 
 
-<img src="https://i.imgur.com/DyclTNV.gif" alt="Gif of Monstrous game">
+<img src="https://i.imgur.com/O403GwI.png">
 
 ### Screen with edit text menu
 
-[Imgur](https://i.imgur.com/dEcl9gl.png)
+<img src="https://i.imgur.com/dEcl9gl.png">
 
 ## Screen with draw menu
 
-[Imgur](https://i.imgur.com/eKEOibI.png)
+<img src="https://i.imgur.com/eKEOibI.png">
 
 ## Screen with animate menu
 
-[Imgur](https://i.imgur.com/E1R9iNx.png)
+<img src="https://i.imgur.com/E1R9iNx.png">
 
 # Screen in present mode
 
-[Imgur](https://i.imgur.com/kHbPaPd.png)
+<img src="https://i.imgur.com/kHbPaPd.png">
 
 ### Top menu
 * 📁 Access file menu
