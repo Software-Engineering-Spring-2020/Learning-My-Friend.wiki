@@ -56,7 +56,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 ### Text edit menu
 * ℳ Change font
 * ⬤ Bulleted list
-* \[#\] Numbered list 
+* \#\ Numbered list 
 
 ### Animate menu
 * ⤳ Animate across screen
