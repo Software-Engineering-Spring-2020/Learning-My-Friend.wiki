@@ -1,3 +1,6 @@
+## NOTE: Not up to date!
+Doesn't reflect our 2.21 meeting. Will try to update by Monday.
+
 ## Overview  
 Learning My Friend is an application that helps make potentially intimidating material fun and understandable for middle-school students  
 
