@@ -1,8 +1,24 @@
 ## NOTE: Not up to date!
 Doesn't reflect our 2.21 meeting. Will try to update by Monday.
 
-## Overview  
+## Overview    
 Learning My Friend is an application that helps make potentially intimidating material fun and understandable for middle-school students  
+
+This functional specification is not complete. It is a dynamic document that will continue to be updated as the program is created. The layout of the screens is included here to illustrate functionality, but will likely change.  
+
+This document also focuses on the user experience, and does not include notes about system architecture or algorithms.  
+
+## Scenarios 
+Here are a few imaginary users and how they  might use our product, to aid in our design.  
+
+### Aadya
+Aadya is a thirteen-year-old student. She doesn't know English very well and is a visual learner. She likes having images for buttons and doesn't want to read English instructions. If she does have to get help on how to use the program, she looks at the "How-To" video. Aadya doesn't get to use a computer very often. She likes that Learning My Friend is intuitive and easy to use, so she doesn't have to waste her scarce computer time learning it. Aadya is learning how to code and finds it a little boring. She finds it easy to focus on her teacher's presentations if they are colorful and have fun animations and sounds. 
+
+### Ms. Siddiqui
+Ms. Siddiqui is a middle-school science teacher. She cares a lot about her students and is a bit of a perfectionist with her presentations. She wants to use more advanced features, like adding numbers on slides, and gets frustrated if she can't find easy ways to do this. She likes spending a long time making  drawings to clarify scientific concepts for her students. She wants to make sure her students have easy access to her slides so they can study the challenging material she's teaching them. She uses presentations in class every day, so they have to run on a Raspberry Pi machine. She also wants to be able to present even if the internet isn't working.
+
+### Dwhani
+Dwhani is seventeen years old. He wasn't able to attend school because he had to help with his father's farm, but the farm has been doing better, so now he can go to school. He's very excited to learn, but he's a little embarrassed about being older. He wants to be able to ask questions in a non-public way. Dwhani has bad eyesight and appreciates large fonts. He has trouble seeing images that his teacher includes in presentations, but he has an easier time reading text, so he likes when his teacher includes captions. He's an auditory learner, so he also likes when his teacher includes sound in her presentations.
 
 ## Nongoals  
 * Supporting themes and templates
@@ -12,8 +28,8 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * Importing videos  
 * Using Latex notation  
 * Image citations  
-* Sub-lists/*
-/* May end up being a goal if it turns out to be simple to implement  
+* Sub-lists^
+^ May end up being a goal if it turns out to be simple to implement  
 
 ## Screens and UI
 
@@ -43,7 +59,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ✎ Access draw menu
 * ⤷ Access animate menu
 * 🙋 Enter present mode
-> Technical note: When the user enters present mode, they navigate through slides using the left and right arrow keys
+> Technical note: When the user enters present mode, they navigate through slides using the left and right arrow keys. They exit present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
 
 ### File menu
 * 💾 Save file
@@ -71,7 +87,7 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * ⤳ Animate moving shape
 * ○ ⬤ Fade in
 * ⬤ ○ Fade out 
-> Technical note: animations start in Present mode as soon as the slide is first opened. When slides are exported, they export what the slide looked like after all animations have been done. 
+> Technical note: animations start in Present mode. The first animation starts when the user clicks (or hits the arrow keys?), then there's the next animation. When slides are exported, they export what the slide looked like after all animations have been done. 
 > Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported? 
 
 ### Object selection menu 
@@ -79,5 +95,3 @@ Learning My Friend is an application that helps make potentially intimidating ma
 * 🗚 Change size
 * ∠ Rotate
 > Technical note: Is there a way to make the object selection menu disappear when it's not being used? Only the "text" and "draw" menus require it.
-
-## Scenarios
