@@ -81,8 +81,3 @@ Learning My Friend is an application that helps make potentially intimidating ma
 > Technical note: Is there a way to make the object selection menu disappear when it's not being used? Only the "text" and "draw" menus require it.
 
 ## Scenarios
-
-## Glossary
-### Object
-Technical: An object is any user-created shape or collection of shapes, including text and DrawSpaces.
-Prose: Objects are everything users work with in Learning My Friend. They can be text, shapes, or even entire slides.
