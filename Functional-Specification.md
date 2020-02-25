@@ -1,10 +1,9 @@
-## NOTE: Not up to date!
-Doesn't reflect our 2.21 meeting. Will try to update by Monday.
+Before reading this document, we recommend familiarizing yourself with the [glossary](https://github.com/Software-Engineering-Spring-2020/Learning-My-Friend/wiki/Glossary)
 
 ## Overview    
 Learning My Friend is an application that helps make potentially intimidating material fun and understandable for middle-school students  
 
-This functional specification is not complete. It is a dynamic document that will continue to be updated as the program is created. The layout of the screens is included here to illustrate functionality, but will likely change.  
+This functional specification is not complete. It is a dynamic document that will continue to be updated as work on the program progresses. The layout of the screens is included here to illustrate functionality, but will likely change.  
 
 This document also focuses on the user experience, and does not include notes about system architecture or algorithms.  
 
@@ -35,19 +34,19 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 
 ### Screen with file menu 
 
-<img src="https://i.imgur.com/O403GwI.png">
+<img src="https://i.imgur.com/htxdkRi.png">
 
 ### Screen with edit text menu
 
-<img src="https://i.imgur.com/dEcl9gl.png">
+<img src="https://i.imgur.com/7ke7DjF.png">
 
 ## Screen with draw menu
 
-<img src="https://i.imgur.com/eKEOibI.png">
+<img src="https://i.imgur.com/dvcSkdv.png">
 
 ## Screen with animate menu
 
-<img src="https://i.imgur.com/E1R9iNx.png">
+<img src="https://i.imgur.com/bSzVt7x.png">
 
 # Screen in present mode
 
@@ -57,9 +56,9 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * 📁 Access file menu
 * 🖹 Access text edit menu
 * ✎ Access draw menu
-* ⤷ Access animate menu
+* 🌠 Access animate menu
 * 🙋 Enter present mode
-> Technical note: When the user enters present mode, they navigate through slides using the left and right arrow keys. They exit present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
+> Usability note: When the user enters present mode, they navigate through slides using the right arrow key to go to the next slide, and the left arrow key to go to a previous slide. They can also click to go to the next slide. If a slide has animations, the right arrow/clicking will play the next animation, and then go to the next slide. The user exits present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
 
 ### File menu
 * 💾 Save file
@@ -78,10 +77,12 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 
 ### Text edit menu
 * ℳ Change font
+* □ Insert text box
 * ⬤ Bulleted list
 * \# Numbered list 
-> Note: I forgot the "Insert Text Box" button. This would be on the left of this menu.
-> Usability note: You can make a bulleted or numbered list after you highlight the text.
+* 🐍 Python 2.7 code
+* 🔗 Insert link
+> Usability note: Changing the font or color, or making a list, impacts the entire text box.
 
 ### Animate menu
 * ⤳ Animate moving shape
@@ -94,4 +95,12 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * ⋆ Select
 * 🗚 Change size
 * ∠ Rotate
+* 🗑 Delete
 > Technical note: Is there a way to make the object selection menu disappear when it's not being used? Only the "text" and "draw" menus require it.
+
+### Slide menu
+* + Insert slide
+* ↑ Move selected slide up
+* ↓ Move selected slide down
+* 🗑 Delete slide
+> Usability note: When you insert a slide, it inserts after the slide that is currently selected
