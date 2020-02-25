@@ -96,7 +96,7 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * 🗚 Change size
 * ∠ Rotate
 * 🗑 Delete
-> Technical note: Is there a way to make the object selection menu disappear when it's not being used? Only the "text" and "draw" menus require it.
+* RGB color sliders
 
 ### Slide menu
 * + Insert slide
