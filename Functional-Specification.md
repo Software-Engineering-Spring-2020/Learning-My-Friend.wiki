@@ -88,8 +88,9 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * ⤳ Animate moving shape
 * ○ ⬤ Fade in
 * ⬤ ○ Fade out 
-> Technical note: animations start in Present mode. The first animation starts when the user clicks (or hits the arrow keys?), then there's the next animation. When slides are exported, they export what the slide looked like after all animations have been done. 
-> Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported? 
+> Technical note: In Present mode, the first animation starts when the user clicks or hits the right arrow key, then the next animation happens. Animations are played in the order they were added in the edit screen. When slides are exported, they export what the slide looked like after all animations have been done.   
+
+> Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported?   
 
 ### Object selection menu 
 * ⋆ Select
