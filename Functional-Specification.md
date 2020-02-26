@@ -61,46 +61,46 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 > Usability note: When the user enters present mode, they navigate through slides using the right arrow key to go to the next slide, and the left arrow key to go to a previous slide. They can also click to go to the next slide. If a slide has animations, the right arrow/clicking will play the next animation, and then go to the next slide. The user exits present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
 
 ### File menu
-* 💾 Save file
-* 🔓 Open file
-* 🖼 Import images
-* 🎵 Import sound
-* 🖃 Export file
+* 💾 Save file | Allows the user to name their file, and choose where on their computer to save it
+* 🔓 Open file | Opens file explorer, allowing user to choose a file to open
+* 🖼 Import images | Opens file explorer, allowing user to choose an image to import
+* 🎵 Import sound | Opens file explorer, allowing user to choose an MP3 file to import
+* 🖃 Export file | Exports file onto a website so the slides can be downloaded
 > Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s. Import image also opens a file explorer, but we don't have any default libraries.    
 
 ### Draw menu
-* ▭ Draw rectangle
-* ○ Draw circle
-* ✎ Freedraw
-* ⎯ Draw line
-* ∿ Draw curve
+* ▭ Draw rectangle | User drags mouse to size rectangle
+* ○ Draw circle | User drags mouse to size circle
+* ✎ Freedraw | User drags mouse on the screen to draw lines
+* ⎯ Draw line | Draws a straight line between two points the user clicks
+* ∿ Draw curve | Draws a smooth curve between four points the user clicks
 
 ### Text edit menu
-* ℳ Change font
-* □ Insert text box
-* ⬤ Bulleted list
-* \# Numbered list 
-* 🔗 Insert link
-> Usability note: Changing the font or color, or making a list, impacts the entire text box.
+* ℳ Change font | Displays a drop-down menu of fonts
+* □ Insert text box | Inserts a text box in the center of the screen 
+* ⬤ Bulleted list | Inserts a text box where each new line is part of a bulleted list
+* \# Numbered list | Inserts a text box where each new line is part of a numbered list
+* 🔗 Insert link | Creates a link from what's in the text box
+> Usability note: Changing the font or color, or making a list, impacts the entire text box.   
+> Technical note: Bullets are still in progress, so they might end up functioning differently  
 
 ### Animate menu
-* ⤳ Animate moving shape
-* ○ ⬤ Fade in
-* ⬤ ○ Fade out 
+* ⤳ Animate moving shape | User clicks where they want the shape to animate to. The starting point is the shape's current position.
+* ○ ⬤ Fade in | Selected shape fades in from being transparent
+* ⬤ ○ Fade out  | Selected shape fades out to being transparent
 > Technical note: In Present mode, the first animation starts when the user clicks or hits the right arrow key, then the next animation happens. Animations are played in the order they were added in the edit screen. When slides are exported, they export what the slide looked like after all animations have been done.   
 
 > Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported?   
 
 ### Object selection menu 
-* ⋆ Select
-* 🗚 Change size
-* ∠ Rotate
-* 🗑 Delete
-* RGB color sliders
+* ⋆ Select | Select an object so the user can edit its properties
+* 🗚 Change size | A slider: the user clicks to the left to make the object smaller, to the right to make it bigger
+* ∠ Rotate |  A slider: the user clicks to the left to rotate left, to the right to rotate right
+* 🗑 Delete | Removes object
+* RGB color sliders |  Edits the fill color of an object 
 
 ### Slide menu
-* + Insert slide
-* ↑ Move selected slide up
-* ↓ Move selected slide down
-* 🗑 Delete slide
-> Usability note: When you insert a slide, it inserts after the slide that is currently selected
+* + Insert slide | Inserts a new slide after the slide that the user is currently editing
+* ↑ Move selected slide up | Moves current slide's position in slide deck
+* ↓ Move selected slide down | Moves current slide's position in slide deck
+* 🗑 Delete slide | Deletes slide user is currently editing
