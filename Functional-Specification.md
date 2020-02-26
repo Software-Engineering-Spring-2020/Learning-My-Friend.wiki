@@ -27,8 +27,8 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * Importing videos  
 * Using Latex notation  
 * Image citations  
-* Sub-lists^
-^ May end up being a goal if it turns out to be simple to implement  
+* Sub-lists
+* Python syntax highlighting  
 
 ## Screens and UI
 
@@ -38,7 +38,7 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 
 ### Screen with edit text menu
 
-<img src="https://i.imgur.com/7ke7DjF.png">
+<img src="https://i.imgur.com/InQWat2.png">
 
 ## Screen with draw menu
 
@@ -66,7 +66,7 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * 🖼 Import images
 * 🎵 Import sound
 * 🖃 Export file
-> Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s.  
+> Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s. Import image also opens a file explorer, but we don't have any default libraries.    
 
 ### Draw menu
 * ▭ Draw rectangle
@@ -80,7 +80,6 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * □ Insert text box
 * ⬤ Bulleted list
 * \# Numbered list 
-* 🐍 Python 2.7 code
 * 🔗 Insert link
 > Usability note: Changing the font or color, or making a list, impacts the entire text box.
 
