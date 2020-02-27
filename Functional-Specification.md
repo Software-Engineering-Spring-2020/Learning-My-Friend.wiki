@@ -34,6 +34,9 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 
 ### Screen with file menu 
 
+**Note:** There are two changes not reflected in the screen images.
+* On the object menu, underneath the trash can, we have an "Undo Delete" button. The icon is an undo arrow and a trash can.
+
 <img src="https://i.imgur.com/htxdkRi.png">
 
 ### Screen with edit text menu
@@ -83,6 +86,8 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * 🔗 Insert link | Creates a link from what's in the text box
 > Usability note: Changing the font or color, or making a list, impacts the entire text box.   
 > Technical note: Bullets are still in progress, so they might end up functioning differently  
+> Technical note : For fonts, the only fonts available are ones that host Bengali/English. We're aiming for 4-5 fonts.
+
 
 ### Animate menu
 * ⤳ Animate moving shape | User clicks where they want the shape to animate to. The starting point is the shape's current position.
@@ -90,13 +95,14 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * ⬤ ○ Fade out  | Selected shape fades out to being transparent
 > Technical note: In Present mode, the first animation starts when the user clicks or hits the right arrow key, then the next animation happens. Animations are played in the order they were added in the edit screen. When slides are exported, they export what the slide looked like after all animations have been done.   
 
-> Open issue: If we import before or after all animations are done, objects that fade in / fade out may get cut off. Is there a way to make sure all objects on the slide are exported?   
+> Technical note: We export pngs from the edit screen, so all objects are guaranteed to be on the screen, even if they fade in or fade out. The objects are de-selected first.
 
 ### Object selection menu 
 * ⋆ Select | Select an object so the user can edit its properties
 * 🗚 Change size | A slider: the user clicks to the left to make the object smaller, to the right to make it bigger
 * ∠ Rotate |  A slider: the user clicks to the left to rotate left, to the right to rotate right
 * 🗑 Delete | Removes object
+* ⟲🗑 Undo Delete | Restores the last object that was deleted
 * RGB color sliders |  Edits the fill color of an object 
 
 ### Slide menu
