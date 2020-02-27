@@ -61,11 +61,11 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 > Usability note: When the user enters present mode, they navigate through slides using the right arrow key to go to the next slide, and the left arrow key to go to a previous slide. They can also click to go to the next slide. If a slide has animations, the right arrow/clicking will play the next animation, and then go to the next slide. The user exits present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
 
 ### File menu
-* 💾 Save file | Allows the user to name their file, and choose where on their computer to save it
+* 💾 Save file | Allows the user to name their file, and choose where on their computer to save it - every time it's saved, the slides are updated and posted on the website
 * 🔓 Open file | Opens file explorer, allowing user to choose a file to open
 * 🖼 Import images | Opens file explorer, allowing user to choose an image to import
 * 🎵 Import sound | Opens file explorer, allowing user to choose an MP3 file to import
-* 🖃 Export file | Exports file onto a website so the slides can be downloaded
+* 🖃 Export file | Exports files into pngs, one for each slide
 > Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s. Import image also opens a file explorer, but we don't have any default libraries.    
 
 ### Draw menu
