@@ -15,3 +15,6 @@ Notes from class
 * Make program easy to install (without needing to install Java)
 * Add borders on buttons so they look more like buttons
 * Change font for buttons to make them more readable
+
+Notes from testing
+* Gray out buttons when you can't use them
