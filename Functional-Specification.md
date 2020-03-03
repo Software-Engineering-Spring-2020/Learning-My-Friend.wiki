@@ -23,19 +23,20 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * Supporting themes and templates
 * Seeing who edited past versions and specific changes  
 * Allowing multiple users to edit the file at the same time  
-* Importing PDFs and choosing when to loop gifs
-* Importing videos  
+* Importing PDFs and choosing when to loop gifs 
 * Using Latex notation  
 * Image citations  
 * Sub-lists
 * Python syntax highlighting  
+* Website and comments  
 
 ## Screens and UI
 
-### Screen with file menu 
-
-**Note:** There are two changes not reflected in the screen images.
+**IMPORTANT NOTE**: Changes not reflected in Screens and UI
 * On the object menu, underneath the trash can, we have an "Undo Delete" button. The icon is an undo arrow and a trash can.
+* On the text edit menu, the "link" button will be removed. Links are automatically added in text boxes. It will be replaced with a "video edit" button, in the spot where the link button used to be. Scroll down to the "Text Edit Menu" for more info on functionality.
+
+### Screen with file menu 
 
 <img src="https://i.imgur.com/htxdkRi.png">
 
@@ -83,10 +84,9 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * □ Insert text box | Inserts a text box in the center of the screen 
 * ⬤ Bulleted list | Inserts a text box where each new line is part of a bulleted list
 * \# Numbered list | Inserts a text box where each new line is part of a numbered list
-* 🔗 Insert link | Creates a link from what's in the text box
+* ▶🔗 Video link | Generates a text box with "http.youtube.com/watch?v=" already filled out. The user inputs the part of the URL that comes after V. The video will then be played on the screen where the video link text box was.
 > Usability note: Changing the font or color, or making a list, impacts the entire text box.   
-> Technical note: Bullets are still in progress, so they might end up functioning differently  
-> Technical note : For fonts, the only fonts available are ones that host Bengali/English. We're aiming for 4-5 fonts.
+> Technical note : For fonts, the only fonts available are ones that host Bengali/English. We're aiming for 4-5 fonts. 
 
 
 ### Animate menu
