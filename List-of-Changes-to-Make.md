@@ -1,6 +1,5 @@
 Changes to be made (near end of the project)
 
-* File menu: currently has "COPY" and "PASTE" buttons. These should be removed.
 * File menu: "IMPORT" button should be "IMPORT IMAGES" button. [Or drop-down for import]
 * File menu: Next to "IMPORT IMAGES," there should be an "IMPORT AUDIO" button. [Or drop-down for import]
 * Text edit menu: The "Font" menu should only work a few selected Bengali fonts.
