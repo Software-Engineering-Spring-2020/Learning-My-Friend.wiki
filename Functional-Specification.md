@@ -35,6 +35,9 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 **IMPORTANT NOTE**: Changes not reflected in Screens and UI
 * On the object menu, underneath the trash can, we have an "Undo Delete" button. The icon is an undo arrow and a trash can.
 * On the text edit menu, the "link" button will be removed. Links are automatically added in text boxes. It will be replaced with a "video edit" button, in the spot where the link button used to be. Scroll down to the "Text Edit Menu" for more info on functionality.
+* On the draw menu, we have removed the "line" and "ellipse" button.  
+* On the object menu, we have removed the "select" tool.  
+* All buttons use text instead of symbols. 
 
 ### Screen with file menu 
 
@@ -62,32 +65,28 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 * ✎ Access draw menu
 * 🌠 Access animate menu
 * 🙋 Enter present mode
-> Usability note: When the user enters present mode, they navigate through slides using the right arrow key to go to the next slide, and the left arrow key to go to a previous slide. They can also click to go to the next slide. If a slide has animations, the right arrow/clicking will play the next animation, and then go to the next slide. The user exits present by hitting escape. They can click links to open them while presenting, but can't edit any other objects.
+> Usability note: When the user enters present mode, they navigate through slides using the present menu. "Prev" goes to the previous slide, "Next" goes to the next slide, and "Esc" exits the presentation mode. (If the user presses the escape key, the entire program will exit). If a slide has animations, clicking next will play the next animation, and then go to the next slide. They can click links to open them while presenting, but can't edit any other objects.
 
 ### File menu
 * 💾 Save file | Allows the user to name their file, and choose where on their computer to save it - every time it's saved, the slides are updated and posted on the website
 * 🔓 Open file | Opens file explorer, allowing user to choose a file to open
-* 🖼 Import images | Opens file explorer, allowing user to choose an image to import
-* 🎵 Import sound | Opens file explorer, allowing user to choose an MP3 file to import
+* Import menu
+   * 🖼 Import images | Opens file explorer, allowing user to choose an image to import
+   * 🎵 Import sound | Opens file explorer, allowing user to choose an MP3 file to import
+   * ▶ Import video | Opens a text box. The beginning of the YouTube url, https://www.youtube.com/watch?v=, is pre-filled. The user must type the part of the YouTube video after v=. Once they exit the text box, the video will download, and will appear on the slide when it's finished downloading.
 * 🖃 Export file | Exports files into pngs, one for each slide
 > Technical note: Importing sound opens a file explorer. It defaults to our library of sounds, but users can also upload their own MP3s. Import image also opens a file explorer, but we don't have any default libraries.    
 
 ### Draw menu
-* ▭ Draw rectangle | User drags mouse to size rectangle
-* ○ Draw circle | User drags mouse to size circle
-* ✎ Freedraw | User drags mouse on the screen to draw lines
-* ⎯ Draw line | Draws a straight line between two points the user clicks
-* ∿ Draw curve | Draws a smooth curve between four points the user clicks
+* ▭ Draw rectangle | User clicks and drags on the screen. They release the mouse when the shape is the desired size.
+* ○ Draw circle | User clicks and drags on the screen. They release the mouse when the shape is the desired size.
+* ✎ Freedraw | User drags mouse on the screen to draw lines. Line completes when the user releases their mouse.
 
 ### Text edit menu
-* ℳ Change font | Displays a drop-down menu of fonts
+* ℳ Change font | Displays a drop-down menu of fonts. All fonts support English and Bengali characters
 * □ Insert text box | Inserts a text box in the center of the screen 
 * ⬤ Bulleted list | Inserts a text box where each new line is part of a bulleted list
-* \# Numbered list | Inserts a text box where each new line is part of a numbered list
-* ▶🔗 Video link | Generates a text box with "http.youtube.com/watch?v=" already filled out. The user inputs the part of the URL that comes after V. The video will then be played on the screen where the video link text box was.
 > Usability note: Changing the font or color, or making a list, impacts the entire text box.   
-> Technical note : For fonts, the only fonts available are ones that host Bengali/English. We're aiming for 4-5 fonts. 
-
 
 ### Animate menu
 * ⤳ Animate moving shape | User clicks where they want the shape to animate to. The starting point is the shape's current position.
@@ -98,7 +97,6 @@ Dwhani is seventeen years old. He wasn't able to attend school because he had to
 > Technical note: We export pngs from the edit screen, so all objects are guaranteed to be on the screen, even if they fade in or fade out. The objects are de-selected first.
 
 ### Object selection menu 
-* ⋆ Select | Select an object so the user can edit its properties
 * 🗚 Change size | A slider: the user clicks to the left to make the object smaller, to the right to make it bigger
 * ∠ Rotate |  A slider: the user clicks to the left to rotate left, to the right to rotate right
 * 🗑 Delete | Removes object
