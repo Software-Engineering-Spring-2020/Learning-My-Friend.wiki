@@ -58,7 +58,7 @@ If you prefer a video guide, you can reference the "How-To" videos. If there are
 * FADEIN: User must have an object selected. The selected shape will fade in from white during Present mode.
 * FADEOUT: User must have an object selected. The selected shape will fade out to white during Present mode.
 * TRANSLATE: User must have an object selected. They click on the screen where they want the shape to start from. Then, they drag their mouse to where they want the shape to move to. The shape will move during Present mode.
-> User note: if you export a presentation that has animations, the animations will show the way they do on the edit screen.
+> Note for users: if you export a presentation that has animations, the animations will show the way they do on the edit screen.
 
 ### Present menu  
 * FROM BEGINNING: Start presenting from beginning slide  
